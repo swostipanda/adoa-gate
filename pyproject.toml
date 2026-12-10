@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adoa-gate"
+version = "1.2.0"
+description = "Zero-dependency Python reference gate for Agent Delegation of Authority (A-DoA / FINOS mi-24)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Swosti Panda", email = "swosti.panda@gmail.com"}]
+requires-python = ">=3.10"
+keywords = ["ai-governance", "mcp", "agents", "finos", "a-doa", "circuit-breaker"]
+
+[project.urls]
+Homepage = "https://swostipanda.github.io/#adoa"
+Specification = "https://doi.org/10.5281/zenodo.23275113"
+Standard = "https://github.com/finos/ai-governance-framework/pull/412"
